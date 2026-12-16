@@ -1,6 +1,5 @@
 # String-Matching-Algorithms
 Implementation of Linear and Circular Pattern Matching using KMP Algorithm.
-# String Matching Algorithms
 
 
 ## Algorithms Covered

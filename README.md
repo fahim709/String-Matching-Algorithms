@@ -1,11 +1,7 @@
 # String-Matching-Algorithms
-Implementation of Linear and Circular Pattern Matching using KMP Algorithm, with a study of Rabin-Karp Algorithm in C.
+Implementation of Linear and Circular Pattern Matching using KMP Algorithm.
 # String Matching Algorithms
 
-This repository contains my Algorithm Lab 04 implementation of string matching algorithms using C.
-
-## Experiment Name
-String Matching Using KMP and Rabin-Karp Algorithms.
 
 ## Algorithms Covered
 

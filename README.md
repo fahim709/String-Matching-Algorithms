@@ -30,8 +30,6 @@ ATATAT ATA
 ## Sample Output
 
 ```text
-Text: ATATAT
-Pattern: ATA
 Linear Matching: 0 2
 Circular Matching: 0 2 4
 ```
